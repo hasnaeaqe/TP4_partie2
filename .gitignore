@@ -1,0 +1,20 @@
+# Fichiers de compilation
+/target/
+/bin/
+/build/
+
+# Fichiers IDE
+/.idea/
+/*.iml
+/*.iws
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers de logs
+*.log
+
+# Base de données H2
+*.mv.db
+*.trace.db
